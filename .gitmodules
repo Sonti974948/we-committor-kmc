@@ -1,0 +1,3 @@
+[submodule "committor_kmc"]
+	path = committor_kmc
+	url = https://github.com/sripkunda/committor_kmc
